@@ -63,6 +63,6 @@ The Power BI dashboard has six KPI cards (Total Orders, Total Revenue, Total Ref
 March 2012 and March 2015 are partial months. The data has no refund reasons and no marketing spend, so channel profitability can't be assessed.
 
 ## Author
-[Your name] | [LinkedIn link]
+Okoro Isaac Chisom | www.linkedin.com/in/isaac-chisom-okoro
 
 #AnalystLabAfrica
